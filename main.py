@@ -90,7 +90,7 @@ class BibliotecaRepo:
             cur.execute("SELECT id, nome, email FROM usuarios ORDER BY nome")
             return cur.fetchall()
 
-    # Empréstimos
+
     def emprestar(self, livro_id: int, usuario_id: int):
         if self.livro_emprestado(livro_id):
             raise ValueError("Livro já emprestado.")
